@@ -2,6 +2,7 @@
 title: Google Mail Reader
 description: Поиск и чтение писем, цепочек переписки и ярлыков в Gmail (только чтение).
 author: Kompot69, Gemini Hydrogen
+funding_url: https://github.com/kompot69/Open-WebUI-Tools
 version: 1.0.0
 requirements: httpx, pydantic
 """
