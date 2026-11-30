@@ -1,7 +1,8 @@
 """
 title: SSH Executor
 description: Execute commands on remote SSH servers. Supports password and private key authentication. Configure servers with name, ip, port, username, and either password or key_file.
-author: assistant
+author: Kompot69, Qwen 3.8
+funding_url: https://github.com/kompot69/Open-WebUI-Tools
 version: 2.0.0
 requirements: paramiko
 """
