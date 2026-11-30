@@ -1,7 +1,8 @@
 """
 title: Telegram Sender (Bot API)
 description: Send a message to a Telegram chat via Bot API.
-author: Kompot69
+author: Kompot69, Qwen 3.8
+funding_url: https://github.com/kompot69/Open-WebUI-Tools
 version: 1.8.0
 requirements: httpx, pydantic
 """
