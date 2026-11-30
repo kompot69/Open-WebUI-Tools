@@ -1,7 +1,8 @@
 """
 title: Google Tasks
 description: Просмотр списков задач, чтение, создание и завершение задач в Google Tasks.
-author: Kompot69
+author: Kompot69, Gemini Hydrogen
+funding_url: https://github.com/kompot69/Open-WebUI-Tools
 version: 1.0.0
 requirements: httpx, pydantic
 """
